@@ -1,0 +1,16 @@
+nav{
+  background-color: #2C3E50;
+  z-index: 10;
+  .navbar-brand{
+    font-size: 30px;
+
+  }
+  .active-link{
+      background-color: #1abc9c;
+  }
+  a{
+    width: fit-content;
+  }
+
+}
+

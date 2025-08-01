@@ -1,1 +1,18 @@
-/* You can add global styles to this file, and also import other style files */
+.p-topmain{
+  padding-top: 100px;
+}
+.p-second{
+  padding-top: 150px;
+}
+
+/* //////////////////////// */
+/* mainheader */
+.mainheader{
+  text-transform: uppercase;
+  .befor ,.after{
+    display: inline-block;
+    width: 70px;
+    height: 4px;
+    background-color: white;
+  }
+}

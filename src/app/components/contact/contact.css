@@ -1,0 +1,19 @@
+.contact{
+  .form{
+    width: 600px;
+    margin: 100px auto 0px;
+    @media screen and (max-width: 768px) {
+      padding-inline: 20px;
+    }
+    input{
+      border: none;
+      border-bottom: solid 1px rgb(147, 147, 147) ;
+      outline: none;
+      
+    }
+    button{
+      background-color: #1ABC9C;
+    }
+  }
+}
+

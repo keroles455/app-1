@@ -1,0 +1,64 @@
+<section class="portfolio min-vh-100 p-second">
+  <header class="mainheader text-center">
+    <h1 class="">portfolio component</h1>
+    <div class="d-flex justify-content-center align-items-center gap-2 ">
+      <span class="befor bg-black"></span>
+    <i class="fa-solid fa-star text-black "></i>
+    <span class="after bg-black"></span>
+    </div>
+  </header>
+  <div  id="img1"   class="layerPhoto   justify-content-center align-items-center" [class]="onplay ? 'd-flex' : 'd-none'" (click)="close($event)">
+     <img class="img-fluid"   [src]="src" alt="">
+  </div>
+  <div class="container mt-3  py-5">
+    <div class="row g-5">
+      <div  class="col-md-12 col-lg-6 col-xl-4 ">
+        <div  class="w-100 rounded-3 overflow-hidden position-relative">
+          <div (click)="display($event)" data-img="imgs/poert1.png" class="w-100 layer d-flex justify-content-center align-items-center text-white">
+            <i class="fa-solid fa-plus"></i>
+          </div>
+          <img class="img-fluid"   src="imgs/poert1.png" alt="">
+        </div>
+      </div>
+      <div class="col-md-12 col-lg-6 col-xl-4 ">
+        <div class="w-100 rounded-3 overflow-hidden position-relative">
+          <div (click)="display($event)" data-img="imgs/port2.png" class="w-100 layer d-flex justify-content-center align-items-center text-white">
+            <i class="fa-solid fa-plus"></i>
+          </div>
+          <img class="img-fluid" src="imgs/port2.png" alt="">
+        </div>
+      </div><div class="col-md-12 col-lg-6 col-xl-4 ">
+        <div class="w-100 rounded-3 overflow-hidden position-relative">
+          <div (click)="display($event)" data-img="imgs/port3.png" class="w-100 layer d-flex justify-content-center align-items-center text-white">
+            <i class="fa-solid fa-plus"></i>
+          </div>
+          <img class="img-fluid" src="imgs/port3.png" alt="">
+        </div>
+      </div>
+            <div class="col-md-12 col-lg-6 col-xl-4 ">
+        <div class="w-100 rounded-3 overflow-hidden position-relative">
+          <div (click)="display($event)" data-img="imgs/poert1.png" class="w-100 layer d-flex justify-content-center align-items-center text-white">
+            <i class="fa-solid fa-plus"></i>
+          </div>
+          <img class="img-fluid" src="imgs/poert1.png" alt="">
+        </div>
+      </div>
+      <div class="col-md-12 col-lg-6 col-xl-4 ">
+        <div class="w-100 rounded-3 overflow-hidden position-relative">
+          <div (click)="display($event)" data-img="imgs/port2.png" class="w-100 layer d-flex justify-content-center align-items-center text-white">
+            <i class="fa-solid fa-plus"></i>
+          </div>
+          <img class="img-fluid" src="imgs/port2.png" alt="">
+        </div>
+      </div><div class="col-md-12 col-lg-6 col-xl-4 ">
+        <div class="w-100 rounded-3 overflow-hidden position-relative">
+          <div (click)="display($event)" data-img="imgs/port3.png"  class="w-100 layer d-flex justify-content-center align-items-center text-white">
+            <i class="fa-solid fa-plus"></i>
+          </div>
+          <img class="img-fluid" src="imgs/port3.png" alt="">
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
